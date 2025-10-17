@@ -1,0 +1,30 @@
+body {
+    background-color: lightblue;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+#sportButton {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: orange;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+
+#sportButton:hover {
+    background-color: darkorange;
+}
+
+#sportDisplay {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+}
